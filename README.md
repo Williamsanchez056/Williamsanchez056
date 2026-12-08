@@ -4,7 +4,7 @@
 
 ### Estudiante de Ingeniería en Sistemas | Desarrollador de software
 
-Desarrollo aplicaciones web y sistemas de gestión, combinando tecnologías del ecosistema .NET, Java y JavaScript.
+Desarrollo aplicaciones web y sistemas de gestión, con enfoque principal en el ecosistema .NET y tecnologías JavaScript.
 
 <a href="https://github.com/Williamsanchez056">
   <img src="https://img.shields.io/badge/GitHub-Williamsanchez056-181717?style=for-the-badge&logo=github" alt="GitHub"/>
@@ -21,7 +21,7 @@ Desarrollo aplicaciones web y sistemas de gestión, combinando tecnologías del 
 
 - 🎓 Estudiante de **Ingeniería en Sistemas**.
 - 💻 Enfocado en desarrollo de aplicaciones web, sistemas administrativos y soluciones de gestión.
-- ⚙️ Trabajo principalmente con **C#, .NET, Blazor, Java y JavaScript**.
+- ⚙️ Mi enfoque principal es **C#, .NET, ASP.NET Core, Blazor, React y JavaScript**.
 - 🗄️ Desarrollo aplicaciones conectadas a bases de datos y servicios backend.
 - 🚀 Me interesa seguir creciendo en arquitectura de software, seguridad, APIs e integración de sistemas.
 
@@ -33,7 +33,6 @@ Estas son las tecnologías que he utilizado en mis proyectos académicos y perso
 
 <p>
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
@@ -48,6 +47,8 @@ Estas son las tecnologías que he utilizado en mis proyectos académicos y perso
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
+  <img src="https://img.shields.io/badge/ASP.NET_Core_Identity-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core Identity"/>
+  <img src="https://img.shields.io/badge/QuickGrid-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="QuickGrid"/>
   <img src="https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="SignalR"/>
   <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=for-the-badge" alt="REST APIs"/>
 </p>
@@ -62,7 +63,7 @@ Estas son las tecnologías que he utilizado en mis proyectos académicos y perso
   <img src="https://img.shields.io/badge/BlazorBootstrap-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="BlazorBootstrap"/>
 </p>
 
-### Java y aplicaciones de escritorio
+### Experiencia académica complementaria: Java y escritorio
 
 <p>
   <img src="https://img.shields.io/badge/JavaFX-3776AB?style=for-the-badge&logo=java&logoColor=white" alt="JavaFX"/>
